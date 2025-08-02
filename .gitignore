@@ -1,0 +1,33 @@
+# Go build cache
+/bin/
+/pkg/
+/*.exe
+/*.test
+*.out
+
+# OS and editor files
+.DS_Store
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+
+# VSCode
+.vscode/
+
+# Go test cache
+**/testdata/
+*.coverprofile
+
+# Local modules and temporary tools
+go.sum
+coverage.out
+
+# Generated binaries
+main
+main.exe
+
+# Benchmark results
+*.bench
+

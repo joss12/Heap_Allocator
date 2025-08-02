@@ -1,0 +1,22 @@
+
+---
+
+### 3. 🧪 Optional: Add Benchmark
+
+Add `allocator_benchmark_test.go`:
+
+```go
+package allocator_test
+
+import (
+	"heap_allocator/allocator"
+	"testing"
+)
+
+func BenchmarkMalloc(b *testing.B) {
+	allocator.InitHeap()
+	for i := 0; i < b.N; i++ {
+		allocator.Malloc(32)
+	}
+}
+
